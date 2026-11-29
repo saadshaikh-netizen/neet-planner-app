@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEET 2027 Planner</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="auth" class="auth" hidden>
+      <h1>NEET 2027 Planner</h1>
+      <p class="muted">Sign in or create a local student account.</p>
+      <label>Username <input id="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="24" placeholder="3–24 letters, numbers, . _ or -"></label>
+      <label>Password <input id="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" placeholder="At least 8 characters"></label>
+      <label>Account type (for new accounts)
+        <select id="role">
+          <option value="student">Student</option>
+          <option value="mentor">Mentor</option>
+        </select>
+      </label>
+      <div class="row">
+        <button id="login" class="primary">Login</button>
+        <button id="register">Register</button>
+      </div>
+      <p id="authmsg" class="muted"></p>
+    </section>
+
+    <section id="app" hidden>
+      <header class="top">
+        <h1>NEET 2027 Planner</h1>
+        <div class="row"><span id="who"></span><button id="logout">Logout</button></div>
+      </header>
+      <div id="dashboard" hidden>
+        <div id="stats" class="stats">
+          <strong id="counts">0 / 0</strong>
+          <div class="bar"><progress id="fill" max="100" value="0"></progress></div>
+          <small id="percent"></small>
+        </div>
+        <p>NEET day: <strong id="days">0</strong></p>
+        <nav id="nav"></nav>
+        <div id="view"></div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
